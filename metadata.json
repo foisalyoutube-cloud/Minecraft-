@@ -1,0 +1,6 @@
+{
+  "name": "Blockcraft",
+  "description": "A 3D voxel sandbox and survival game built in Three.js with procedural terrain, crafting, dynamic day/night skies, creatures, and persistent worlds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
